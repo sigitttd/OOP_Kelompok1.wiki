@@ -9,7 +9,5 @@ menjelaskan konsep variabel dan tipe data pada java serta berikan contohnya
 ### A. *IF-ELSE*
 ### B. *Looping*
 ## 5. Fungsi
-menjelaskan perbedaan dasar mengenai java dan pyhton, seperti peruntukan dsj
 ## 6. Kelas dan Objek
-menjelaskan konsep variabel dan tipe data pada java serta berikan contohnya
 ## 7. Import Modul/Library
