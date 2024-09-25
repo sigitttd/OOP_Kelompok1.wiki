@@ -12,8 +12,10 @@ menjelaskan konsep variabel dan tipe data pada java serta berikan contohnya
 ## 6. Kelas dan Objek [THASYA]
 
 4.Pengkondisian
-##A.Branching
-##Percabangan if-else
+
+A.Branching
+
+Percabangan if-else
 ```java
 int nilai = 75;
 
@@ -46,6 +48,7 @@ switch (hari) {
 }
 ```
 B.Looping
+
 Perulangan for
 ```java
 for (int i = 1; i <= 5; i++) {
