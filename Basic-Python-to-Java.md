@@ -28,6 +28,7 @@ if (nilai >= 80) {
 }
 ```
 Percabangan switch-case
+```java
 int hari = 3;
 
 switch (hari) {
@@ -43,27 +44,30 @@ switch (hari) {
     default:
         System.out.println("Hari tidak valid");
 }
-
+```
 B.Looping
 Perulangan for
+```java
 for (int i = 1; i <= 5; i++) {
     System.out.println("Perulangan ke-" + i);
 }
-
+```
 Perulangan while
+```java
 int j = 1;
 while (j <= 5) {
     System.out.println("Perulangan ke-" + j);
     j++;
 }
-
+```
 Perulangan do-while
+```java
 int k = 1;
 do {
     System.out.println("Perulangan ke-" + k);
     k++;
 } while (k <= 5);
-
+```
 
 **Perbedaan for, while, dan do-while:**
 
