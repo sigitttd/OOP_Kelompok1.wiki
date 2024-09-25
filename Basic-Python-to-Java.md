@@ -14,6 +14,7 @@ menjelaskan konsep variabel dan tipe data pada java serta berikan contohnya
 4.Pengkondisian
 A.Branching
 Percabangan if-else
+```java
 int nilai = 75;
 
 if (nilai >= 80) {
@@ -25,7 +26,7 @@ if (nilai >= 80) {
 } else {
     System.out.println("Nilai Anda kurang dari C");
 }
-
+```
 Percabangan switch-case
 int hari = 3;
 
