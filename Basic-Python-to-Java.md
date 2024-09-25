@@ -10,6 +10,79 @@ menjelaskan konsep variabel dan tipe data pada java serta berikan contohnya
 ### B. *Looping*
 ## 5. Fungsi [SIGIT]
 ## 6. Kelas dan Objek [THASYA]
+
+4.Pengkondisian
+A.Branching
+Percabangan if-else
+int nilai = 75;
+
+if (nilai >= 80) {
+    System.out.println("Nilai Anda A");
+} else if (nilai >= 70) {
+    System.out.println("Nilai Anda B");
+} else if (nilai >= 60) {
+    System.out.println("Nilai Anda C");
+} else {
+    System.out.println("Nilai Anda kurang dari C");
+}
+
+Percabangan switch-case
+int hari = 3;
+
+switch (hari) {
+    case 1:
+        System.out.println("Senin");
+        break;
+    case 2:
+        System.out.println("Selasa");
+        break;
+    case 3:
+        System.out.println("Rabu");
+        break;
+    default:
+        System.out.println("Hari tidak valid");
+}
+
+B.Looping
+Perulangan for
+for (int i = 1; i <= 5; i++) {
+    System.out.println("Perulangan ke-" + i);
+}
+
+Perulangan while
+int j = 1;
+while (j <= 5) {
+    System.out.println("Perulangan ke-" + j);
+    j++;
+}
+
+Perulangan do-while
+int k = 1;
+do {
+    System.out.println("Perulangan ke-" + k);
+    k++;
+} while (k <= 5);
+
+
+**Perbedaan for, while, dan do-while:**
+
+- **for:** Cocok digunakan ketika jumlah perulangan sudah diketahui.
+- **while:** Cocok digunakan ketika jumlah perulangan belum diketahui, tetapi kondisi penghentian sudah jelas.
+
+| Aspek                  | Java                                          | Python                                                        |
+| ---------------------- | --------------------------------------------- | ------------------------------------------------------------- |
+| *Tipe Bahasa*          | Bahasa statis (compiled)                      | Bahasa dinamis (interpreted)                                  |
+| *Sintaks*              | Lebih ketat dan verbose                       | Lebih ringkas dan mudah dibaca                                |
+| *Kecepatan Eksekusi*   | Lebih cepat karena terkompilasi               | Lebih lambat karena diinterpretasi                            |
+| *Pengelolaan Memori*   | Memiliki garbage collection                   | Memiliki garbage collection                                   |
+| *Platform*             | Dapat berjalan di mana saja dengan JVM        | Dapat berjalan di berbagai platform                           |
+| *Penggunaan*           | Banyak digunakan dalam aplikasi enterprise    | Banyak digunakan untuk pengembangan web dan data science      |
+| *Ketersediaan Library* | Banyak library untuk pengembangan enterprise  | Banyak library untuk analisis data dan pengembangan web       |
+| *Multithreading*       | Mendukung multithreading secara native        | Multithreading kurang efisien karena GIL                      |
+| *Komunitas*            | Komunitas besar dan mapan                     | Komunitas besar dan terus berkembang                          |
+| *Aplikasi*             | Aplikasi desktop, web, mobile, dan enterprise | Aplikasi web, scripting, data analysis, dan machine learning  |
+
+
 1. Kelas (buah)
 Kelas ini memiliki atribut seperti `nama`, `warna`, dan `harga`, serta beberapa metode untuk mendapatkan informasi tentang buah.
 ```java
