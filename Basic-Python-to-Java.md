@@ -12,7 +12,7 @@ menjelaskan konsep variabel dan tipe data pada java serta berikan contohnya
 ## 6. Kelas dan Objek [THASYA]
 
 4.Pengkondisian
-A.Branching
+*A.Branching
 Percabangan if-else
 ```java
 int nilai = 75;
@@ -73,7 +73,7 @@ do {
 
 - **for:** Cocok digunakan ketika jumlah perulangan sudah diketahui.
 - **while:** Cocok digunakan ketika jumlah perulangan belum diketahui, tetapi kondisi penghentian sudah jelas.
-
+- **do-while:** Mirip dengan while, tetapi dijamin akan berjalan setidaknya sekali.
 | Aspek                  | Java                                          | Python                                                        |
 | ---------------------- | --------------------------------------------- | ------------------------------------------------------------- |
 | *Tipe Bahasa*          | Bahasa statis (compiled)                      | Bahasa dinamis (interpreted)                                  |
