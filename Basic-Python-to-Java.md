@@ -7,14 +7,6 @@ menjelaskan konsep variabel dan tipe data pada java serta berikan contohnya
 ## 3. Print [SIGIT]
 ## 4. Pengkondisian [FARHAN]
 ### A. *Branching*
-### B. *Looping*
-## 5. Fungsi [SIGIT]
-## 6. Kelas dan Objek [THASYA]
-
-4.Pengkondisian
-
-A.Branching
-
 Percabangan if-else
 ```java
 int nilai = 75;
@@ -47,8 +39,8 @@ switch (hari) {
         System.out.println("Hari tidak valid");
 }
 ```
-B.Looping
 
+### B. *Looping*
 Perulangan for
 ```java
 for (int i = 1; i <= 5; i++) {
@@ -92,6 +84,9 @@ do {
 | *Aplikasi*             | Aplikasi desktop, web, mobile, dan enterprise | Aplikasi web, scripting, data analysis, dan machine learning  |
 
 
+
+## 5. Fungsi [SIGIT]
+## 6. Kelas dan Objek [THASYA]
 1. Kelas (buah)
 Kelas ini memiliki atribut seperti `nama`, `warna`, dan `harga`, serta beberapa metode untuk mendapatkan informasi tentang buah.
 ```java
