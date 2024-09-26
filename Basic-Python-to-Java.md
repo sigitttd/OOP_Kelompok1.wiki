@@ -86,7 +86,7 @@ do {
 
 
 ## 5. Fungsi [SIGIT]
-## 6. Kelas dan Objek [THASYA]
+## 6. Kelas dan Objek
 1. Kelas (buah)
 Kelas ini memiliki atribut seperti `nama`, `warna`, dan `harga`, serta beberapa metode untuk mendapatkan informasi tentang buah.
 ```java
@@ -164,4 +164,99 @@ public class Main {
 2. Kompilasi dan jalankan kelas `Main`.
 
 Dengan mengikuti langkah-langkah ini, Anda akan melihat output yang menunjukkan informasi tentang buah-buahan yang telah dibuat sebagai objek dalam program Java.
-## 7. Import Modul/Library [THASYA]
+## 7. Import Modul/Library 
+
+Untuk memahami **import library dasar Python** dan bagaimana konsep serupa diterapkan atau dikonversi ke Java, mari kita bandingkan kedua bahasa ini dalam hal manajemen pustaka (library) dan struktur kode.
+
+### **Dasar-dasar Import Library di Python**
+Python menggunakan modul dan pustaka eksternal untuk memperluas fungsionalitasnya. Anda dapat mengimpor pustaka dengan menggunakan kata kunci `import`.
+
+#### **Contoh Import di Python:**
+```python
+import math  # Mengimpor library built-in untuk matematika
+import os  # Mengimpor library built-in untuk operasi sistem
+from datetime import datetime  # Mengimpor kelas tertentu dari modul
+```
+
+- **Library Built-in**: Contohnya adalah `math`, `os`, `sys`, `datetime`.
+- **Library Pihak Ketiga**: Anda bisa menginstal dan mengimpor library eksternal menggunakan **pip**.
+
+#### **Penggunaan Library dalam Python:**
+Setelah diimpor, Anda bisa menggunakan fungsi atau kelas dari library tersebut:
+```python
+import math
+
+print(math.sqrt(16))  # Output: 4.0
+```
+
+### **Konversi Konsep Import ke Java**
+Java juga mendukung penggunaan **library** atau **package**. Namun, caranya berbeda dengan Python. Dalam Java, Anda menggunakan kata kunci `import` untuk membawa kelas atau package ke dalam ruang lingkup.
+
+#### **Contoh Import di Java:**
+```java
+import java.util.Scanner;  // Mengimpor Scanner untuk input pengguna
+import java.util.Date;     // Mengimpor kelas Date
+```
+
+- **Library Built-in**: Java memiliki pustaka standar yang luas seperti `java.util`, `java.io`, dan `java.math`.
+- **Library Pihak Ketiga**: Anda dapat menambahkan library pihak ketiga (biasanya dalam bentuk JAR file) menggunakan **Maven**, **Gradle**, atau menambahkannya secara manual.
+
+#### **Penggunaan Library di Java:**
+Setelah Anda mengimpor kelas, Anda dapat langsung menggunakannya dalam kode Anda:
+```java
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);  // Membuat instance dari Scanner
+        System.out.println("Enter a number: ");
+        int number = scanner.nextInt();  // Membaca input pengguna
+        System.out.println("You entered: " + number);
+    }
+}
+```
+
+### **Perbedaan Utama antara Python dan Java dalam Hal Import:**
+1. **Namespace**: 
+   - Di **Python**, seluruh modul dapat diimpor dan Anda dapat mengakses fungsi atau kelas dengan notasi titik (`math.sqrt`).
+   - Di **Java**, Anda mengimpor kelas atau seluruh package, dan tidak perlu menggunakan notasi titik setelah diimpor (`Date` langsung digunakan tanpa `java.util.Date` setelah diimpor).
+   
+2. **Modul vs. Package**: 
+   - **Python**: Modul adalah file `.py` yang berisi kode Python, dan package adalah direktori yang berisi modul.
+   - **Java**: Package adalah kumpulan dari kelas dan interface.
+
+3. **Manajemen Pustaka Pihak Ketiga**:
+   - **Python** menggunakan **pip** untuk mengelola library eksternal.
+   - **Java** umumnya menggunakan **Maven** atau **Gradle** untuk mengelola dependensi dalam proyek.
+
+### **Contoh Konversi Python ke Java**
+
+#### Python Code:
+```python
+import math
+
+def calculate_circle_area(radius):
+    return math.pi * radius ** 2
+
+print(calculate_circle_area(5))
+```
+
+#### Java Code:
+```java
+import java.lang.Math;  // Import Math class
+
+public class CircleArea {
+    public static double calculateCircleArea(double radius) {
+        return Math.PI * Math.pow(radius, 2);  // Menggunakan Math.PI dan Math.pow
+    }
+
+    public static void main(String[] args) {
+        System.out.println(calculateCircleArea(5));  // Output: 78.53981633974483
+    }
+}
+```
+
+### **Kesimpulan:**
+- **Python** menggunakan `import` untuk memuat modul dan package yang berisi fungsi, kelas, atau variabel yang ingin digunakan.
+- **Java** menggunakan `import` untuk memuat kelas atau package, dan Java lebih spesifik tentang mana yang diimpor.
+- Meskipun konsep dasarnya mirip (mengimpor dan menggunakan pustaka), mekanisme di balik pengelolaan pustaka eksternal dan struktur package berbeda antara Python dan Java.
