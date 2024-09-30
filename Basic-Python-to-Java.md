@@ -1,11 +1,178 @@
 # Dasar-Dasar Python dan Konversi ke Java
 
-## 1. Intro Java [MITA]
-menjelaskan perbedaan dasar mengenai java dan pyhton, seperti peruntukan dsj
-## 2. Variabel dan Tipe Data [MITA]
-menjelaskan konsep variabel dan tipe data pada java serta berikan contohnya
-## 3. Print [SIGIT]
-## 4. Pengkondisian [FARHAN]
+ 1. Intro Java
+
+Berikut merupakan penjelasan singkat mengenai perbedaan Java dan Python dari beberapa aspek.
+
+| Aspek                    | Java                                       | Python                                      |
+|--------------------------|--------------------------------------------|---------------------------------------------|
+| **Tipe Bahasa**           | Bahasa statis (compiled)                   | Bahasa dinamis (interpreted)                |
+| **Sintaks**               | Lebih ketat dan verbose                    | Lebih ringkas dan mudah dibaca              |
+| **Kecepatan Eksekusi**    | Lebih cepat karena terkompilasi            | Lebih lambat karena diinterpretasi          |
+| **Pengelolaan Memori**    | Memiliki garbage collection                | Memiliki garbage collection                 |
+| **Platform**              | Dapat berjalan di mana saja dengan JVM     | Dapat berjalan di berbagai platform         |
+| **Penggunaan**            | Banyak digunakan dalam aplikasi enterprise | Banyak digunakan untuk pengembangan web dan data science |
+| **Ketersediaan Library**  | Banyak library untuk pengembangan enterprise| Banyak library untuk analisis data dan pengembangan web |
+| **Multithreading**        | Mendukung multithreading secara native     | Multithreading kurang efisien karena GIL    |
+| **Komunitas**             | Komunitas besar dan mapan                  | Komunitas besar dan terus berkembang        |
+| **Aplikasi**              | Aplikasi desktop, web, mobile, dan enterprise | Aplikasi web, scripting, data analysis, dan machine learning |
+
+## 2. Konsep Variabel dan Tipe Data
+
+### Variabel
+Variabel adalah tempat untuk menyimpan data dalam program. Setiap variabel memiliki nama yang unik dan dapat menyimpan nilai dari tipe data tertentu. Di Java, sebelum menggunakan variabel, Anda harus mendeklarasikan tipe data dan nama variabel.
+
+### Tipe Data
+Tipe data mendefinisikan jenis nilai yang dapat disimpan dalam variabel. Java memiliki beberapa tipe data, yang dibagi menjadi dua kategori utama: *tipe data primitif* dan *tipe data referensi*.
+
+#### 1. Tipe Data Primitif
+Tipe data primitif adalah tipe data dasar yang disediakan oleh Java. Berikut adalah tipe data primitif yang umum digunakan:
+
+| Tipe Data  | Ukuran (bytes) | Rentang Nilai                          |
+|------------|----------------|----------------------------------------|
+| int      | 4              | -2.147.483.648 hingga 2.147.483.647   |
+| double   | 8              | ±1.79769313486231570E+308              |
+| float    | 4              | ±3.40282347E+38                        |
+| char     | 2              | 0 hingga 65.535 (karakter Unicode)     |
+| boolean  | 1              | true atau false                   |
+
+#### 2. Tipe Data Referensi
+Tipe data referensi menyimpan referensi (alamat) ke objek di memori. Tipe data ini termasuk array, string, dan objek yang dibuat dari kelas. Contoh tipe data referensi adalah String, Array, dan objek dari kelas yang dibuat pengguna.
+##### Contoh Deklarasi dan Penggunaan Variabel
+
+```java
+public class VariableExample {
+    public static void main(String[] args) {
+        // Tipe data primitif
+        int age = 25;                      // integer
+        double salary = 5000.50;          // float
+        char initial = 'A';                // karakter
+        boolean isEmployed = true;         // boolean
+
+        // Tipe data referensi
+        String name = "Alice";             // string
+
+        // Mencetak nilai variabel
+        System.out.println("Name: " + name);
+        System.out.println("Age: " + age);
+        System.out.println("Salary: " + salary);
+        System.out.println("Initial: " + initial);
+        System.out.println("Employed: " + isEmployed);
+    }
+}
+```
+## 3. Print 
+
+Untuk melakukan ***print*** di Java, terdapat beberapa metode yang biasa digunakan, yaitu:
+1. `System.out.print()`: Metode ini mencetak teks tanpa menambahkan baris baru di akhir.
+2. `System.out.println()`: Metode ini mencetak teks dan menambahkan baris baru di akhir (newline).
+3. `System.out.printf()`: Metode ini mencetak teks dengan format yang lebih fleksibel, mirip dengan `printf` di bahasa C.
+#### Contoh Penggunaan di Java:
+
+```java
+public class Main {
+    public static void main(String[] args) {
+        // System.out.print(): mencetak tanpa menambahkan newline
+        System.out.print("Hello, ");
+        System.out.print("World!");
+
+        // System.out.println(): mencetak dengan menambahkan newline
+        System.out.println("Hello, World!");
+
+        // System.out.printf(): mencetak dengan format tertentu
+        int age = 25;
+        System.out.printf("My age is %d years.\n", age);
+    }
+}
+```
+
+
+
+Java memerlukan penulisan yang lebih panjang dengan `System.out`, sementara Python menawarkan cara yang lebih ringkas dan sederhana.
+
+Di Java, string formatting seperti pada Python (dengan **f-string**, **`format()`**, atau **`%`**) tidak ada secara langsung. Namun, Java memiliki beberapa cara untuk melakukan **string formatting** yang serupa dengan Python seperti:
+- **`System.out.printf()`**: Mirip dengan `%` formatting di Python.
+- **`String.format()`**: Alternatif untuk memformat string, mirip dengan **`format()`** di Python.
+- **`MessageFormat.format()`**: Alternatif lain untuk memformat string dengan cara yang lebih mudah dibaca.
+
+| Java                            | Python                           |
+|----------------------------------|----------------------------------|
+| `System.out.printf("Hello %s", name)` | `print("Hello {}".format(name))` |
+| `String.format("Hello %s", name)` | `f"Hello {name}"`                |
+| `MessageFormat.format("Hello {0}", name)` | `format()` atau `f-string`     |
+Berikut adalah penjelasan dan contoh dari masing-masing metode:
+
+### 1. `System.out.printf()`
+Metode ini memungkinkan kita untuk mencetak teks dengan format menggunakan placeholder seperti `%d` untuk integer, `%s` untuk string, dan `%f` untuk floating point.
+
+**Contoh:**
+```java
+public class Main {
+    public static void main(String[] args) {
+        int age = 25;
+        String name = "John";
+        double height = 1.75;
+
+        // Menggunakan printf dengan format
+        System.out.printf("Name: %s, Age: %d, Height: %.2f meters\n", name, age, height);
+    }
+}
+```
+**Output:**
+```
+Name: John, Age: 25, Height: 1.75 meters
+```
+
+### 2. `String.format()`
+Ini serupa dengan `printf()`, tetapi tidak mencetak langsung ke output. Sebaliknya, ia mengembalikan string yang sudah diformat. Ini mirip dengan metode `format()` di Python.
+
+**Contoh:**
+```java
+public class Main {
+    public static void main(String[] args) {
+        int age = 25;
+        String name = "John";
+        double height = 1.75;
+
+        // Menggunakan String.format
+        String formattedString = String.format("Name: %s, Age: %d, Height: %.2f meters", name, age, height);
+        System.out.println(formattedString);
+    }
+}
+```
+
+**Output:**
+```
+Name: John, Age: 25, Height: 1.75 meters
+```
+
+### 3. `MessageFormat.format()`
+Metode ini memungkinkan kita memformat string dengan cara yang lebih readable. Placeholder-nya berbentuk `{0}`, `{1}`, dan seterusnya, mirip dengan cara `format()` di Python.
+
+**Contoh:**
+```java
+import java.text.MessageFormat;
+
+public class Main {
+    public static void main(String[] args) {
+        int age = 25;
+        String name = "John";
+        double height = 1.75;
+
+        // Menggunakan MessageFormat.format
+        String message = MessageFormat.format("Name: {0}, Age: {1}, Height: {2} meters", name, age, height);
+        System.out.println(message);
+    }
+}
+```
+
+**Output:**
+```
+Name: John, Age: 25, Height: 1.75 meters
+```
+
+
+## 4. Pengkondisian
 ### A. *Branching*
 Percabangan if-else
 ```java
