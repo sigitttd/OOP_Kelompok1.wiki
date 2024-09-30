@@ -1,6 +1,6 @@
 # Dasar-Dasar Python dan Konversi ke Java
 
- 1. Intro Java
+## 1. Intro Java
 
 Berikut merupakan penjelasan singkat mengenai perbedaan Java dan Python dari beberapa aspek.
 
