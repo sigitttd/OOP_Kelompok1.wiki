@@ -252,7 +252,45 @@ do {
 
 
 
-## 5. Fungsi [SIGIT]
+## 5. Fungsi
+
+Di Java, fungsi dikenal sebagai **metode** dan biasanya dideklarasikan di dalam kelas. Java adalah bahasa yang **statis dan berorientasi objek**, sehingga setiap fungsi harus menjadi bagian dari kelas. Metode di Java juga membutuhkan deklarasi **tipe kembalian** dan **tipe parameter** secara eksplisit. 
+
+Setiap metode dapat berupa **`static`** atau **`non-static`**:
+- **Metode static**: Dapat dipanggil tanpa membuat objek dari kelas.
+- **Metode non-static**: Hanya bisa dipanggil setelah membuat objek dari kelas.
+
+#### Perbedaan dengan Python
+1. **Deklarasi tipe**: Java membutuhkan tipe kembalian dan tipe parameter yang spesifik, sementara Python tidak.
+2. **Struktur**: Java memerlukan semua metode untuk berada dalam kelas, sedangkan di Python, fungsi bisa berdiri sendiri tanpa kelas.
+3. **Kompilasi**: Java adalah bahasa yang dikompilasi, sedangkan Python adalah bahasa yang diinterpretasi.
+
+#### Contoh Penggunaan Fungsi di Java
+
+```java
+public class Example {
+    // Metode static
+    public static void printMessage() {
+        System.out.println("Hello from Java!");
+    }
+
+    // Metode non-static
+    public int addNumbers(int a, int b) {
+        return a + b;
+    }
+
+    public static void main(String[] args) {
+        // Memanggil metode static tanpa membuat objek
+        printMessage();
+
+        // Membuat objek untuk memanggil metode non-static
+        Example example = new Example();
+        int result = example.addNumbers(5, 10);
+        System.out.println("Sum: " + result);
+    }
+}
+```
+
 ## 6. Kelas dan Objek
 1. Kelas (buah)
 Kelas ini memiliki atribut seperti `nama`, `warna`, dan `harga`, serta beberapa metode untuk mendapatkan informasi tentang buah.
