@@ -271,13 +271,13 @@ public class LogicalOperatorsExample {
 }
 
 ```
-**Kesimpulan dari Fungsi Masing-masing Kode:**
+#### **Kesimpulan dari Fungsi Masing-masing Kode:**
 
-**-If-Else:** Membuat keputusan sederhana antara dua kemungkinan.
-**-If-Else If-Else:** Membuat keputusan dengan lebih dari dua kemungkinan berdasarkan beberapa kondisi.
-**-Switch: Mengambil** keputusan berdasarkan nilai diskret atau kategori dengan banyak pilihan.
-**-Operator Ternary:** Cara singkat untuk membuat keputusan sederhana, biasanya digunakan untuk menetapkan nilai.
-**-Penggunaan Operator Logika dalam If-Else:** Menggabungkan beberapa kondisi dengan operator logika (AND, OR) untuk membuat keputusan yang lebih kompleks.
+* **If-Else:** Membuat keputusan sederhana antara dua kemungkinan.
+* **If-Else If-Else:** Membuat keputusan dengan lebih dari dua kemungkinan berdasarkan beberapa kondisi.
+* **Switch: Mengambil** keputusan berdasarkan nilai diskret atau kategori dengan banyak pilihan.
+* **Operator Ternary:** Cara singkat untuk membuat keputusan sederhana, biasanya digunakan untuk menetapkan nilai.
+* **Penggunaan Operator Logika dalam If-Else:** Menggabungkan beberapa kondisi dengan operator logika (AND, OR) untuk membuat keputusan yang lebih kompleks.
 
 
 
