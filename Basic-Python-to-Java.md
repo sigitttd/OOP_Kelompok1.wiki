@@ -188,49 +188,89 @@ public class IfElseExample {
 }
 
 ```
-Percabangan switch-case
+### If-Else If-Else Statement
 ```java
-int hari = 3;
+public class IfElseIfExample {
+    public static void main(String[] args) {
+        int nilai = 85;
 
-switch (hari) {
-    case 1:
-        System.out.println("Senin");
-        break;
-    case 2:
-        System.out.println("Selasa");
-        break;
-    case 3:
-        System.out.println("Rabu");
-        break;
-    default:
-        System.out.println("Hari tidak valid");
+        if (nilai >= 90) {
+            System.out.println("A");
+        } else if (nilai >= 80) {
+            System.out.println("B");
+        } else if (nilai >= 70) {
+            System.out.println("C");
+        } else {
+            System.out.println("D");
+        }
+    }
 }
-```
 
-### B. *Looping*
-Perulangan for
-```java
-for (int i = 1; i <= 5; i++) {
-    System.out.println("Perulangan ke-" + i);
-}
-```
-Perulangan while
-```java
-int j = 1;
-while (j <= 5) {
-    System.out.println("Perulangan ke-" + j);
-    j++;
-}
-```
-Perulangan do-while
-```java
-int k = 1;
-do {
-    System.out.println("Perulangan ke-" + k);
-    k++;
-} while (k <= 5);
 ```
 
+### Switch Statement
+```java
+public class SwitchExample {
+    public static void main(String[] args) {
+        int hari = 3;
+
+        switch (hari) {
+            case 1:
+                System.out.println("Senin");
+                break;
+            case 2:
+                System.out.println("Selasa");
+                break;
+            case 3:
+                System.out.println("Rabu");
+                break;
+            case 4:
+                System.out.println("Kamis");
+                break;
+            case 5:
+                System.out.println("Jumat");
+                break;
+            case 6:
+                System.out.println("Sabtu");
+                break;
+            case 7:
+                System.out.println("Minggu");
+                break;
+            default:
+                System.out.println("Hari tidak valid");
+        }
+    }
+}
+
+```
+### Operator Ternary
+```java
+public class TernaryExample {
+    public static void main(String[] args) {
+        int angka = -5;
+
+        String hasil = (angka > 0) ? "Positif" : "Negatif atau Nol";
+        System.out.println(hasil);
+    }
+}
+
+```
+### Penggunaan Operator Logika dalam If-Else
+```java
+public class LogicalOperatorsExample {
+    public static void main(String[] args) {
+        int umur = 25;
+        boolean isMember = true;
+
+        if (umur > 18 && isMember) {
+            System.out.println("Anda dapat masuk ke klub");
+        } else {
+            System.out.println("Anda tidak bisa masuk");
+        }
+    }
+}
+
+```
 **Perbedaan for, while, dan do-while:**
 
 - **for:** Cocok digunakan ketika jumlah perulangan sudah diketahui.
