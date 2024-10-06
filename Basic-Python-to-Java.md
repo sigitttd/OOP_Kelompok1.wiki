@@ -173,20 +173,20 @@ Name: John, Age: 25, Height: 1.75 meters
 
 
 ## 4. Pengkondisian
-### A. *Branching*
-Percabangan if-else
+### Percabangan if-else
 ```java
-int nilai = 75;
+public class IfElseExample {
+    public static void main(String[] args) {
+        int angka = 10;
 
-if (nilai >= 80) {
-    System.out.println("Nilai Anda A");
-} else if (nilai >= 70) {
-    System.out.println("Nilai Anda B");
-} else if (nilai >= 60) {
-    System.out.println("Nilai Anda C");
-} else {
-    System.out.println("Nilai Anda kurang dari C");
+        if (angka > 0) {
+            System.out.println("Angka positif");
+        } else {
+            System.out.println("Angka negatif atau nol");
+        }
+    }
 }
+
 ```
 Percabangan switch-case
 ```java
