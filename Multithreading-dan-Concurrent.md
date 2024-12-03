@@ -1,11 +1,4 @@
-Dalam **Object-Oriented Programming (OOP)**, konsep-konsep seperti **abstraction**, **encapsulation**, **inheritance**, dan **polymorphism** sangat relevan dalam penerapan **concurrent programming** dan **multithreading**.
 
-- **Encapsulation (Enkapsulasi):** Dalam multithreading, setiap thread dapat memiliki tugas spesifik dengan data dan logikanya sendiri yang tersembunyi di dalam objek. Enkapsulasi ini membantu mengelola data dan menghindari konflik antar thread.
-- **Inheritance (Pewarisan):** Java mendukung multithreading dengan memungkinkan thread dibuat melalui pewarisan kelas `Thread`. Pewarisan ini memungkinkan pengembang menambahkan logika spesifik dalam thread dengan cara yang modular.
-- **Polymorphism:** Multithreading sering memanfaatkan **interface `Runnable`**. Dengan menggunakan interface ini, berbagai implementasi dapat dikerjakan dalam thread tanpa tergantung pada implementasi tertentu.
-- **Abstraction (Abstraksi):** Dengan memanfaatkan framework seperti `ExecutorService`, detail tentang bagaimana thread dikelola (pooling, lifecycle) menjadi tersembunyi, sehingga pengembang dapat fokus pada logika aplikasi, bukan pengelolaan thread.
-
----
 ## **1. Pengertian Multithreading dan Concurrency**
 
 ### **Thread**
