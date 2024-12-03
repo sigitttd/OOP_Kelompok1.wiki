@@ -317,6 +317,8 @@ public class ExecutorServiceExample {
 
 ## **3. Sinkronisasi dan Keamanan Thread di Java**
 
+![](https://www.codingeek.com/wp-content/uploads/2014/09/Security-in-Java.png)
+
 Dalam lingkungan **multithread**, beberapa thread sering mengakses sumber daya yang sama (misalnya data atau file). Tanpa pengelolaan yang baik, akses ini dapat menyebabkan **data tidak konsisten** atau perilaku yang tidak diinginkan. **Sinkronisasi** adalah mekanisme untuk mengontrol akses ke sumber daya bersama sehingga mencegah masalah tersebut dan memastikan keamanan thread.
 
 ---
